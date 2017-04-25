@@ -6,7 +6,7 @@ if (boolean condition) {
     //do something if condition is true
 }
 ```
-```
+```java
 String animal = "dog";
 if (animal.equals("dog")) {
     System.out.println("Bark!");
@@ -21,7 +21,7 @@ if (boolean condition) {
     //do something if the condition is false
 }
 ```
-```
+```java
 String animal = "generic animal";
 if (animal.equals("dog")) {
     System.out.println("Bark!");
@@ -40,7 +40,7 @@ if (boolean condition) {
     //if any of the previous conditions is true then do something
 }
 ```
-```
+```java
 String animal = "cat";
 if (animal.equals("dog")) {
     System.out.println("Bark!");
@@ -52,7 +52,7 @@ if (animal.equals("dog")) {
 ```
 
 ## switch Statement
-```
+```java
 int day = 6;
 switch (day) {
     case 1:  
@@ -85,12 +85,51 @@ switch (day) {
 # Looping
 
 ## while Statement
+```
+while (boolean expression) {
+    //execute this block of code
+}
+```
+```java
+int i = 0;
+while (i < 10) {
+    System.out.println("i = " + i++);
+}
+```
 
 ## do while Statement
+```
+do {
+    //execute this block of code first
+    //then evaluate boolean expression
+} while (boolean expression);
+```
+```java
+int i = 0;
+do {
+    System.out.println("i = " + i++);
+} while (i < 10);
+```
 
 ## for Statement
+```
+for (assignment; evaluation; update) {
+    //execute this block of code
+}
+```
+```java
+for (int i = 0; i < 10; i++) {
+    System.out.println("i = " + i);
+}
+```
 
 ## for each Statement
+This is the enhanced for.
+```java
+int[] numbers = new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+for (int number: numbers) {
+    System.out.println("number = " + number);
+}
 
 ## continue Statement
 

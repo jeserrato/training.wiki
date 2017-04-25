@@ -130,7 +130,28 @@ int[] numbers = new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
 for (int number: numbers) {
     System.out.println("number = " + number);
 }
+```
 
 ## continue Statement
+```java
+int [] numbers = {10, 20, 30, 40, 50};
+for(int x : numbers ) {
+    if( x == 30 ) {
+        continue;
+    }
+    System.out.print( x );
+    System.out.print("\n");
+}
+```
 
 ## break Statement
+```java
+int [] numbers = {10, 20, 30, 40, 50};
+for(int x : numbers ) {
+    if( x == 30 ) {
+        break;
+    }
+    System.out.print( x );
+    System.out.print("\n");
+}
+```

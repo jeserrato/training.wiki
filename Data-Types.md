@@ -8,12 +8,12 @@
 8. **char**: Single 16-bit Unicode character, minimum value of '\u0000' (or 0) and a maximum value of '\uffff' (or 65,535 inclusive).
 
 # Default values
-1. byte	                   0
-2. short                   0
-3. int	                   0
-4. long	                   0L
-5. float                   0.0f
-6. double                  0.0d
-7. char	                   '\u0000'
-8. boolean                 false
-9. String (or any object)  null
+1. **byte**: 0
+2. **short**: 0
+3. **int**: 0
+4. **long**: 0L
+5. **float**: 0.0f
+6. **double**: 0.0d
+7. **char**: '\u0000'
+8. **boolean**: false
+9. **String** (or any object): null

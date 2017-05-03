@@ -1,1 +1,1 @@
-REpresentational State Transfer (REST)
+REpresentational State Transfer (REST) - [Roy Fielding's Dissertation](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)

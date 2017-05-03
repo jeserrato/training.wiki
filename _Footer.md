@@ -1,2 +1,1 @@
-Wiki Training  
-Jesús Serrato
+**Wiki Training - Jesús Serrato**

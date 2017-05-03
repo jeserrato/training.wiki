@@ -1,1 +1,2 @@
-Java Training 2017
+Wiki Training
+Jesús Serrato

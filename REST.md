@@ -20,3 +20,8 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 5. Uniform Interface
 6. Layered System
 7. Code-On-Demand (Optional)
+
+### REST Architectural Elements
+
+1. Resources and resource indentifiers
+2. Representations

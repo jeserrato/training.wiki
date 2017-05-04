@@ -23,5 +23,29 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 
 ### REST Architectural Elements
 
-1. Resources and resource indentifiers
-2. Representations
+### Data Elements
+
+1. Resource
+2. Resource Identifier
+3. Resource metadata
+4. Representation
+5. Representation metadata
+6. Control data
+
+* Resources and resource indentifiers
+* Representations
+
+### Connectors
+
+1. Client
+2. Server
+3. Cache
+4. Resolver
+5. Tunnel
+
+### Components
+
+1. User agent
+2. Origin server
+3. Gateway
+4. Proxy 

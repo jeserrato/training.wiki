@@ -11,6 +11,8 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 
 * Modern Web architecture
 
+### Deriving REST
+
 1. Starting with the null style
 2. Client-Server
 3. Stateless

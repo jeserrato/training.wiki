@@ -4,9 +4,6 @@
 
 REpresentational State Transfer (REST) - [Roy Fielding's Dissertation](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
 
-REST over HTTP
-http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
-
 ## REST Architectural Style
 
 * Modern Web architecture
@@ -59,7 +56,7 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 * Resources are addressable via URIs  
 scheme://host:port/path?queryString#fragment
 
-* Finite set of operations (HTTP Methods)  
+* Finite set of operations ([HTTP methods](REST over HTTP http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html))  
   1. GET  
   2. PUT  
   3. POST  

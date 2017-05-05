@@ -59,8 +59,7 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 * Resources are addressable via URIs  
 scheme://host:port/path?queryString#fragment
 
-* Finite set of operations  
-* HTTP methods  
+* Finite set of operations (HTTP Methods)  
 1. GET  
 2. PUT  
 3. POST  

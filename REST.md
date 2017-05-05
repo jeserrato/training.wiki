@@ -60,9 +60,9 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 scheme://host:port/path?queryString#fragment
 
 * Finite set of operations (HTTP Methods)  
-1. GET  
-2. PUT  
-3. POST  
-4. DELETE  
-5. HEAD  
+  1. GET  
+  2. PUT  
+  3. POST  
+  4. DELETE  
+  5. HEAD  
 6. OPTIONS

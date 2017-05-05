@@ -49,6 +49,7 @@ REpresentational State Transfer (REST) - [Roy Fielding's Dissertation](https://w
 * REST is not protocol specific
 
 * REST principles can be used to build distributed services and model service - oriented architectures (SOAs)
+  * Reusability
 
 ### Adressability
 Resources are addressable via URIs  

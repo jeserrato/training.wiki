@@ -61,5 +61,5 @@ scheme://host:port/path?queryString#fragment
   2. PUT
   3. POST
   4. DELETE
-  5. __HEAD  
-  6. __OPTIONS
+  5. _HEAD_  
+  6. _OPTIONS_

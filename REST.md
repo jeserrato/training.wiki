@@ -29,9 +29,6 @@ REpresentational State Transfer (REST) - [Roy Fielding's Dissertation](https://w
 5. Representation metadata
 6. Control data
 
-* Resources and resource indentifiers
-* Representations
-
 ### Connectors
 
 1. Client

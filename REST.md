@@ -56,14 +56,14 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 
 * REST principles can be used to build distributed services and model service - oriented architectures (SOAs)
 
-* Resources are addressable via URIs
+* Resources are addressable via URIs  
 scheme://host:port/path?queryString#fragment
 
 * Finite set of operations  
-** HTTP methods  
-*** GET  
-*** PUT  
-*** POST  
-*** DELETE  
-*** HEAD  
-*** OPTIONS
+* HTTP methods    
+* GET  
+* PUT  
+* POST  
+* DELETE  
+* HEAD  
+* OPTIONS

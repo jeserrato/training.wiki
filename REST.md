@@ -57,9 +57,9 @@ REpresentational State Transfer (REST) - [Roy Fielding's Dissertation](https://w
 scheme://host:port/path?queryString#fragment
 
 * Finite set of operations ([HTTP methods](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)) via a uniform interface
-  1. GET 
-  2. PUT
-  3. POST
-  4. DELETE
+  1. **GET** 
+  2. **PUT**
+  3. **POST**
+  4. **DELETE**
   5. _HEAD_  
   6. _OPTIONS_

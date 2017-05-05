@@ -53,10 +53,12 @@ REpresentational State Transfer (REST) - [Roy Fielding's Dissertation](https://w
 
 * REST principles can be used to build distributed services and model service - oriented architectures (SOAs)
 
-* Resources are addressable via URIs  
+### Adressability
+Resources are addressable via URIs  
 scheme://host:port/path?queryString#fragment
 
-* Finite set of operations ([HTTP methods](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)) via a uniform interface
+### Uniform Constrained Interface
+Finite set of operations ([HTTP methods](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html))
   1. **GET** 
   2. **PUT**
   3. **POST**
@@ -66,5 +68,8 @@ scheme://host:port/path?queryString#fragment
   7. TRACE
   8. CONNECT
 
-* Representation format
-http://www.json.org/
+### Representation
+* (JSON)[http://www.json.org/]
+* XML
+* YAML
+* Any format you can come up with

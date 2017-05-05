@@ -69,7 +69,7 @@ Finite set of operations ([HTTP methods](http://www.w3.org/Protocols/rfc2616/rfc
   8. CONNECT
 
 ### Representation
-* (JSON)[http://www.json.org/]
+* [JSON](http://www.json.org/)
 * XML
 * YAML
 * Any format you can come up with

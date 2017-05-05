@@ -49,3 +49,6 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html
 2. Origin server
 3. Gateway
 4. Proxy 
+
+## REST over HTTP
+

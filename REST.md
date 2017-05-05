@@ -61,5 +61,10 @@ scheme://host:port/path?queryString#fragment
   2. **PUT**
   3. **POST**
   4. **DELETE**
-  5. _HEAD_  
-  6. _OPTIONS_
+  5. HEAD  
+  6. OPTIONS
+  7. TRACE
+  8. CONNECT
+
+* Representation format
+http://www.json.org/
